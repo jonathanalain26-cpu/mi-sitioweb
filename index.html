@@ -1,0 +1,2004 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Mundo África | Turismo</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect"
+href="https://fonts.gstatic.com"
+crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+rel="stylesheet">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<script src="https://unpkg.com/scrollreveal"></script>
+
+<style>
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:'Poppins',sans-serif;
+
+scroll-behavior:smooth;
+
+}
+
+body{
+
+background:#07131f;
+
+color:white;
+
+overflow-x:hidden;
+
+}
+
+/*=========================
+SCROLL
+==========================*/
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#08111c;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:#00c853;
+
+border-radius:30px;
+
+}
+
+/*=========================
+HEADER
+==========================*/
+
+header{
+
+height:100vh;
+
+background:
+
+linear-gradient(rgba(0,0,0,.55),
+rgba(0,0,0,.65)),
+
+url("https://cdn.colombia.com/sdi/2024/10/10/los-inconvenientes-que-podria-llegar-a-tener-el-rio-nilo-por-el-cambio-climatico-1258176.jpg");
+
+background-size:cover;
+
+background-position:center;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+text-align:center;
+
+position:relative;
+
+}
+
+header::before{
+
+content:"";
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:
+
+linear-gradient(to top,
+#07131f 0%,
+transparent 70%);
+
+left:0;
+
+bottom:0;
+
+}
+
+.hero{
+
+position:relative;
+
+z-index:2;
+
+}
+
+.hero h1{
+
+font-size:75px;
+
+font-weight:800;
+
+margin-bottom:20px;
+
+text-shadow:0 10px 30px black;
+
+}
+
+.hero span{
+
+color:#00e676;
+
+}
+
+.hero p{
+
+font-size:22px;
+
+opacity:.9;
+
+margin-bottom:40px;
+
+}
+
+.hero button{
+
+padding:18px 40px;
+
+border:none;
+
+border-radius:40px;
+
+background:#00c853;
+
+color:white;
+
+font-size:18px;
+
+cursor:pointer;
+
+transition:.35s;
+
+}
+
+.hero button:hover{
+
+transform:translateY(-5px);
+
+box-shadow:0 15px 30px rgba(0,200,83,.5);
+
+}
+
+/*=========================
+MENU
+==========================*/
+
+nav{
+
+position:sticky;
+
+top:0;
+
+z-index:999;
+
+display:flex;
+
+justify-content:center;
+
+gap:40px;
+
+padding:20px;
+
+background:rgba(5,20,30,.85);
+
+backdrop-filter:blur(18px);
+
+border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+nav a{
+
+text-decoration:none;
+
+color:white;
+
+font-weight:600;
+
+transition:.3s;
+
+}
+
+nav a:hover{
+
+color:#00e676;
+
+}
+
+/*=========================
+SECCIONES
+==========================*/
+
+section{
+
+width:min(1200px,92%);
+
+margin:auto;
+
+padding:90px 0;
+
+}
+
+.titulo{
+
+font-size:42px;
+
+text-align:center;
+
+margin-bottom:50px;
+
+color:#00e676;
+
+}
+
+/*=========================
+TARJETAS
+==========================*/
+
+.cards{
+
+display:grid;
+
+grid-template-columns:
+
+repeat(auto-fit,minmax(300px,1fr));
+
+gap:30px;
+
+}
+
+.card{
+
+background:rgba(255,255,255,.06);
+
+backdrop-filter:blur(15px);
+
+border:1px solid rgba(255,255,255,.08);
+
+border-radius:25px;
+
+overflow:hidden;
+
+transition:.45s;
+
+}
+
+.card:hover{
+
+transform:translateY(-15px);
+
+box-shadow:0 25px 40px rgba(0,0,0,.45);
+
+}
+
+.card img{
+
+width:100%;
+
+height:240px;
+
+object-fit:cover;
+
+transition:.5s;
+
+}
+
+.card:hover img{
+
+transform:scale(1.08);
+
+}
+
+.card h3{
+
+padding:20px;
+
+color:#00e676;
+
+}
+
+.card p{
+
+padding:0 20px 25px;
+
+line-height:1.8;
+
+}
+
+/*=========================
+TABLA
+==========================*/
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+overflow:hidden;
+
+border-radius:20px;
+
+background:rgba(255,255,255,.05);
+
+}
+
+th{
+
+background:#00c853;
+
+padding:18px;
+
+}
+
+td{
+
+padding:16px;
+
+text-align:center;
+
+}
+
+tr:nth-child(even){
+
+background:rgba(255,255,255,.05);
+
+}
+
+/*=========================
+VIDEO
+==========================*/
+
+iframe{
+
+width:100%;
+
+height:600px;
+
+border:none;
+
+border-radius:25px;
+
+box-shadow:0 20px 50px rgba(0,0,0,.4);
+
+}
+
+/*=========================
+CANVAS
+==========================*/
+
+#canvasBox{
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+}
+
+canvas{
+
+background:#0b2032;
+
+border-radius:25px;
+
+border:3px solid #00e676;
+
+box-shadow:0 0 40px rgba(0,230,118,.3);
+
+}
+
+/*=========================
+DRAG DROP
+==========================*/
+
+.game{
+
+display:flex;
+
+flex-wrap:wrap;
+
+justify-content:center;
+
+gap:40px;
+
+}
+
+.item{
+
+width:180px;
+
+padding:20px;
+
+background:#00c853;
+
+border-radius:20px;
+
+cursor:grab;
+
+text-align:center;
+
+font-size:22px;
+
+font-weight:bold;
+
+transition:.35s;
+
+}
+
+.item:hover{
+
+transform:scale(1.05);
+
+}
+
+.drop{
+
+width:250px;
+
+height:150px;
+
+border:3px dashed #00e676;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+border-radius:20px;
+
+background:#10263a;
+
+font-size:22px;
+
+}
+
+/*=========================
+FORMULARIO
+==========================*/
+
+form{
+
+background:rgba(255,255,255,.05);
+
+padding:40px;
+
+border-radius:25px;
+
+}
+
+input,
+select,
+textarea{
+
+width:100%;
+
+padding:15px;
+
+margin:15px 0;
+
+background:#10263a;
+
+border:none;
+
+border-radius:12px;
+
+color:white;
+
+}
+
+button{
+
+padding:15px 35px;
+
+border:none;
+
+background:#00c853;
+
+border-radius:35px;
+
+color:white;
+
+cursor:pointer;
+
+}
+
+/*=========================
+AUTOR
+==========================*/
+
+.autor{
+
+display:flex;
+
+flex-wrap:wrap;
+
+gap:40px;
+
+align-items:center;
+
+background:rgba(255,255,255,.05);
+
+padding:40px;
+
+border-radius:30px;
+
+}
+
+.autor img{
+
+width:220px;
+
+border-radius:50%;
+
+border:5px solid #00e676;
+
+}
+
+/*=========================
+FOOTER
+==========================*/
+
+footer{
+
+padding:40px;
+
+text-align:center;
+
+background:#04111b;
+
+margin-top:80px;
+
+}
+
+
+.contador{
+position:relative;margin:60px auto 20px;max-width:320px;text-align:center;background:#00c853;color:#fff;
+padding:12px 20px;border-radius:12px;font-size:20px;font-weight:bold;
+box-shadow:0 0 15px rgba(0,0,0,.5);z-index:9999;}
+#visitas{color:#FFD700;font-size:24px;}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ===========================
+     HERO
+============================ -->
+
+<header id="inicio">
+
+    <div class="hero">
+
+        <h1>
+            Mundo <span>África</span>
+        </h1>
+
+        <p>
+            Un continente lleno de naturaleza,
+            cultura, historia y aventuras inolvidables.
+        </p>
+
+        <button onclick="document.getElementById('lugares').scrollIntoView({behavior:'smooth'})">
+            Explorar
+        </button>
+
+    </div>
+
+</header>
+
+<!-- ===========================
+     MENU
+============================ -->
+
+<nav>
+
+<a href="#inicio">
+<i class="fa-solid fa-house"></i>
+Inicio
+</a>
+
+<a href="#lugares">
+<i class="fa-solid fa-earth-africa"></i>
+Lugares
+</a>
+
+<a href="#tabla">
+<i class="fa-solid fa-table"></i>
+Tabla
+</a>
+
+<a href="#video">
+<i class="fa-solid fa-video"></i>
+Video
+</a>
+
+<a href="#canvas">
+<i class="fa-solid fa-palette"></i>
+Canvas
+</a>
+
+<a href="#dragdrop">
+<i class="fa-solid fa-hand"></i>
+Juego
+</a>
+
+<a href="#formulario">
+<i class="fa-solid fa-envelope"></i>
+Contacto
+</a>
+
+</nav>
+
+
+
+<!-- ===========================
+     PRESENTACIÓN
+============================ -->
+
+<section>
+
+<h2 class="titulo">
+
+Bienvenido a Mundo África
+
+</h2>
+
+<p
+style="text-align:center;
+font-size:20px;
+line-height:2;
+max-width:1000px;
+margin:auto;">
+
+África posee algunos de los paisajes más impresionantes
+del planeta.
+
+Desde enormes desiertos hasta montañas nevadas,
+selvas tropicales,
+cascadas gigantes y playas paradisíacas.
+
+En esta página descubrirás algunos de los destinos
+más famosos del continente.
+
+</p>
+
+</section>
+
+<!-- ===========================
+     GALERÍA
+============================ -->
+
+<section id="lugares">
+
+<h2 class="titulo">
+
+Maravillas de África
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Cataratas_Victoria" target="_blank">
+
+<img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRcEJLdWAilXZUU30ajApvrLiOTS64h9gNDyt7hX9spLA&s=10">
+</a>
+
+<h3>
+Cataratas Victoria
+
+</h3>
+<p>
+
+Estas cataratas figuran entre las más espectaculares del planeta. son conocidas localmente como las cataratas Mosi-oa-Tunya, el humo que truena.
+
+</p>
+
+</div>
+
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Kilimanjaro">
+
+
+<img src="https://static.nationalgeographicla.com/files/styles/image_3200/public/resized-nationalgeographic_2737761.jpg?w=1900&h=1267">
+</a>
+<h3>
+
+Monte Kilimanjaro
+
+</h3>
+
+<p>
+
+La montaña más alta de África,
+con nieve permanente
+y vistas espectaculares.
+
+</p>
+
+</div>
+
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Sahara">
+
+<img src="https://cdn.getyourguide.com/image/format=webp,fit=crop,gravity=auto,quality=60,width=1440/dam/iStock-592000442-HEADER-MOBILE.jpg">
+</a>
+<h3>
+
+Desierto del Sahara
+
+</h3>
+
+<p>
+
+En el Sáhara hay muchas actividades para disfrutar, como paseos en quad, observación de estrellas, sandboard, acampada o senderismo.  
+
+</p>
+
+</div>
+
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Parque_nacional_Serengueti">
+
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/23/4d/e4/8f/serengeti-national-park.jpg?w=1200&h=-1&s=1"> </a>
+
+<h3>
+
+Parque Serengeti
+
+</h3>
+
+<p>
+
+Es mundialmente famoso por la Gran Migración, un movimiento increíble de más de un millón de ñus y cebras.
+
+</p>
+
+</div>
+
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Delta_del_Okavango">
+
+<img src="https://blackpepper.travel/cache/2023-01/blackpepper-botswana-head-17-2x-1333x659.jpg">
+</a>
+
+<h3>
+
+Delta del Okavango
+
+</h3>
+
+<p>
+
+Es un enorme oasis acuático, hogar de una asombrosa variedad de vida silvestre y sede de algunos de los mejores safaris de Botsuana.
+
+</p>
+
+</div>
+
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Avenida_de_los_Baobabs">
+
+<img src="https://cdn-thumbs.ohmyprints.net/1/209c4acbb7be7f3b71bd957e0387268f/817x600/thumbnail/fit.jpg">
+</a>
+<h3>
+
+Avenida de los Baobabs
+
+</h3>
+
+<p>
+
+Este extraordinario sitio presenta una impresionante fila de majestuosos árboles baobab, algunos de los cuales tienen más de 800 años.
+</p>
+
+</div>
+
+<div class="card">
+
+<a href="https://es.wikipedia.org/wiki/Nilo">
+<img src="https://cdn.colombia.com/sdi/2024/10/10/los-inconvenientes-que-podria-llegar-a-tener-el-rio-nilo-por-el-cambio-climatico-1258176.jpg">
+</a>
+<h3>
+
+Rio Nilo
+
+</h3>
+
+<p>
+
+El Nilo es el río más largo del mundo y se encuentra en el continente africano. 
+
+</p>
+
+</div>
+
+<div class="card">
+
+<a href="https://es.wikipedia.org/wiki/Templo_de_Rams%C3%A9s_II_(Abu_Simbel)">
+<img src="https://www.luxorandaswan.com/images/16804026370abo-simbel-1-1.jpg">
+</a>
+<h3>
+
+Templo Abu Simbel (Ramsés II)
+
+</h3>
+
+<p>
+Abu Simbel es un complejo de dos templos excavados en la roca, uno dedicado a Ramsés II, y otro a Nefertari, su primera esposa. 
+
+</p>
+
+</div>
+
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Parque_nacional_Tsingy_de_Bemaraha">
+
+<img src="https://media.istockphoto.com/id/1817273387/es/foto/una-mochilera-con-arn%C3%A9s-de-escalada-se-encuentra-en-un-puente-colgante-de-madera-sobre-un.jpg?s=612x612&w=0&k=20&c=QoLwtuhN0Ms55Tvy0ONT695xGWtSzAiUFhRI5xi5VWU=">
+</a>
+<h3>
+
+Parque Tsingy de Bemaraha
+
+</h3>
+
+<p>
+Situado en la isla más grande del continente africano, este parque es impresionante por las formas de sus montañas, fruto de más de 250 millones de erosión.
+</p>
+
+</div>
+<div class="card">
+<a href="https://www.fauna-flora.org/explained/fabulous-fynbos-the-extraordinary-plants-and-pollinators-of-the-cape-floral-kingdom/">
+
+<img src="https://content-viajes.nationalgeographic.com.es/medio/2018/01/22/primavera-en-west-coast-national-park-cerca-de-ciudad-del-cabo-web_aea965e5.jpg">
+</a>
+<h3>
+
+Plantas Autóctonas Flora Del Cabo Occidental
+
+</h3>
+
+<p>
+Hogar de prácticamente todas las especies de proteas del mundo, incluyendo la espectacular protea real, la flor nacional de Sudáfrica, el Reino Floral del Cabo es una de las regiones con mayor biodiversidad del planeta y una de las más amenazadas. 
+</p>
+
+</div>
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Lago_Nakuru">
+<img src="https://dynamic-media-cdn.tripadvisor.com/media/photo-o/24/01/c3/40/visit-lake-nakuru-and.jpg?w=1200&h=-1&s=1">
+</a>
+<h3>
+Lago Nakuru
+
+</h3>
+
+<p>
+Hermoso entorno natural para el avistamiento de aves y; sobre todo; de animales autóctonos. El lago es casi de un paisaje lunar.
+</p>
+
+</div>
+<div class="card">
+<a href="https://es.wikipedia.org/wiki/Seychelles">
+<img src="https://www.aventuraafrica.com/application/files/live/2414/9024/8213/web-aventuraafrica-destination-seychelles-denis-exterior.jpg?fID=1449&d=1&s=w1200">
+</a>
+<h3>
+
+Playa de Seychelles
+
+</h3>
+
+<p>
+Son consideradas unas de las más hermosas y fotografiadas del mundo, famosas por sus aguas turquesas, arena blanca y singulares formaciones de granito.
+</p>
+
+</div>
+
+
+</div>
+
+</section>
+
+<!-- ==========================================
+TABLA DE DESTINOS
+=========================================== -->
+
+<section id="tabla">
+
+<h2 class="titulo">
+Destinos Turísticos
+</h2>
+
+<table>
+
+<tr>
+
+<th>Lugar</th>
+
+<th>País</th>
+
+<th>Tipo</th>
+
+<th>Nivel</th>
+
+</tr>
+
+<tr>
+
+<td>Monte Kilimanjaro</td>
+
+<td>Tanzania</td>
+
+<td>Montaña</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+
+<tr>
+
+<td>Cataratas Victoria</td>
+
+<td>Zambia / Zimbabue</td>
+
+<td>Cascada</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+
+<tr>
+
+<td>Delta del Okavango</td>
+
+<td>Botsuana</td>
+
+<td>Reserva Natural</td>
+
+<td>⭐⭐⭐⭐</td>
+
+</tr>
+
+<tr>
+
+<td>Avenida de los Baobabs</td>
+
+<td>Madagascar</td>
+
+<td>Arboles</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+
+<tr>
+
+<td>Desierto del Sahara</td>
+
+<td>Norte de África</td>
+
+<td>Desierto</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+
+<tr>
+
+<td>Parque Serengeti</td>
+
+<td>Tanzania</td>
+
+<td>Safari</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+
+<tr>
+
+<td>Río Nilo</td>
+
+<td>Egipto</td>
+
+<td>Río</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+<tr>
+
+<td>Parque Tsingy de Bemaraha</td>
+
+<td>Madagascar</td>
+
+<td>Reserva Natural</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+<tr>
+
+<td>Templo Abu Simbel (Ramsés II)</td>
+
+<td>Egipto</td>
+
+<td>Arquitectura Antigua</td>
+
+<td>⭐⭐⭐⭐</td>
+
+</tr>
+<tr>
+
+<td>Playa de Seychelles</td>
+
+<td>Madagascar / Kenia</td>
+
+<td>Playa</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+<tr>
+
+<td>Lago Nakuru</td>
+
+<td>Kenia</td>
+
+<td>Lago</td>
+
+<td>⭐⭐⭐⭐</td>
+
+</tr>
+<tr>
+
+<td>Plantas Autóctonas Flora Del Cabo Occidental</td>
+
+<td>Sudáfrica</td>
+
+<td>Flora</td>
+
+<td>⭐⭐⭐⭐⭐</td>
+
+</tr>
+
+
+</table>
+
+</section>
+
+<!-- ==========================================
+VIDEO
+=========================================== -->
+
+<section id="video">
+
+    <h2 class="titulo">
+        Mundo África (Video)
+    </h2>
+
+    <a href="https://www.youtube.com/watch?v=O5Lw4uqiuZQ" target="_blank">
+       <img src="https://cdn.colombia.com/sdi/2024/10/10/los-inconvenientes-que-podria-llegar-a-tener-el-rio-nilo-por-el-cambio-climatico-1258176.jpg"
+     style="width:1200%; max-width:1200px; height:auto;">
+    </a>
+
+</section>
+<!-- ==========================================
+CANVAS
+=========================================== -->
+
+<section id="canvas">
+
+<h2 class="titulo">
+
+Canvas Interactivo
+
+</h2>
+
+<div id="canvasBox">
+
+<canvas
+id="mundoCanvas"
+width="900"
+height="450">
+</canvas>
+
+</div>
+
+<p
+style="
+text-align:center;
+margin-top:25px;
+font-size:20px;
+color:#9be7b1;">
+
+El paisaje se animará automáticamente cuando cargue la página.
+
+</p>
+
+</section>
+
+<!-- ==========================================
+ESTADÍSTICAS
+=========================================== -->
+
+<section>
+
+<h2 class="titulo">
+
+Datos Curiosos
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3
+style="font-size:45px;text-align:center;">
+54
+</h3>
+
+<p
+style="text-align:center;">
+Países conforman el continente africano.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3
+style="font-size:45px;text-align:center;">
+1.4 B
+</h3>
+
+<p
+style="text-align:center;">
+Habitantes aproximadamente.
+</p>
+
+</div>
+
+<div class="card">
+
+<h3
+style="font-size:45px;text-align:center;">
+8
+</h3>
+<p
+style="text-align:center;">
+Patrimonios naturales declarados por la UNESCO.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- =====================================================
+JUEGO DRAG & DROP
+====================================================== -->
+
+<section id="dragdrop">
+
+<h2 class="titulo">
+
+Juego Interactivo
+
+</h2>
+
+<p style="text-align:center;font-size:20px;margin-bottom:40px;">
+
+Arrastra cada lugar turístico hacia la categoría correcta.
+
+</p>
+
+<div id="score"
+style="text-align:center;
+font-size:35px;
+font-weight:bold;
+color:#00e676;
+margin-bottom:30px;">
+
+Puntos: 0
+
+</div>
+
+<div class="game">
+
+<div>
+
+<h3 style="margin-bottom:15px;">
+Lugares
+</h3>
+
+<div class="item"
+id="sahara"
+draggable="true">
+Sahara
+</div>
+
+<br>
+
+<div class="item"
+id="nilo"
+draggable="true">
+Nilo
+</div>
+
+<br>
+
+<div class="item"
+id="kilimanjaro"
+draggable="true">
+Kilimanjaro
+</div>
+
+</div>
+
+<div>
+
+<h3 style="margin-bottom:15px;">
+Desierto
+</h3>
+
+<div
+class="drop"
+data-correct="sahara">
+
+Suelta aquí
+
+</div>
+
+<br>
+
+<h3 style="margin-bottom:15px;">
+Río
+</h3>
+
+<div
+class="drop"
+data-correct="nilo">
+
+Suelta aquí
+
+</div>
+
+<br>
+
+<h3 style="margin-bottom:15px;">
+Montaña
+</h3>
+
+<div
+class="drop"
+data-correct="kilimanjaro">
+
+Suelta aquí
+
+</div>
+
+</div>
+
+</div>
+
+<br><br>
+
+<div
+style="
+width:100%;
+height:30px;
+background:#1d2b3d;
+border-radius:30px;
+overflow:hidden;">
+
+<div
+id="barra"
+
+style="
+width:0%;
+height:100%;
+background:#00e676;
+transition:.5s;">
+
+</div>
+
+</div>
+
+<br>
+
+<h2
+id="mensaje"
+
+style="
+text-align:center;
+color:#00e676;">
+
+</h2>
+
+</section>
+
+<!-- =====================================================
+FORMULARIO
+====================================================== -->
+
+<section id="formulario">
+
+    <h2 class="titulo">
+        Reserva tu Viaje
+    </h2>
+
+    <form onsubmit="enviarReserva(event)">
+
+        <input
+            type="text"
+            placeholder="Nombre completo"
+            required>
+
+        <input
+            type="email"
+            placeholder="Correo electrónico"
+            required>
+
+        <select required>
+
+            <option>Monte Kilimanjaro</option>
+            <option>Parque Serengeti</option>
+            <option>Delta del Okavango</option>
+            <option>Desierto del Sahara</option>
+            <option>Avenida de los Baobabs</option>
+            <option>Templo Abu Simbel</option>
+            <option>Parque Tsingy de Bemaraha</option>
+            <option>Playa de Seychelles</option>
+            <option>Lago Nakuru</option>
+            <option>Plantas Flora del Cabo</option>
+            <option>Río Nilo</option>
+            <option>Cataratas Victoria</option>
+
+        </select>
+
+        <textarea
+            rows="6"
+            placeholder="Escribe tu mensaje"
+            required></textarea>
+
+        <button type="submit">
+            Enviar Reserva
+        </button>
+
+    </form>
+
+</section>
+
+<script>
+function enviarReserva(event) {
+    event.preventDefault();
+
+    alert("✅ Su reserva se ha realizado con éxito. ¡Gracias por elegirnos!");
+
+    // Opcional: limpia el formulario
+    event.target.reset();
+}
+</script>
+
+
+<!-- ======================================================
+RESEÑA DEL AUTOR
+======================================================= -->
+
+<section id="autor">
+
+<h2 class="titulo">
+
+Autor del Proyecto
+
+</h2>
+
+<div class="autor">
+
+<img
+src="https://st4.depositphotos.com/5934840/23454/v/450/depositphotos_234542254-stock-illustration-man-profile-smiling-cartoon-vector.jpg"
+alt="Autor">
+
+<div>
+
+<h2 style="color:#00e676;margin-bottom:10px;">
+
+Jonathan Alaín
+
+</h2>
+
+<h3 style="margin-bottom:20px;">
+
+Estudiante de Ingeniería en Informática
+
+</h3>
+
+<p style="line-height:2;">
+
+Estudiante de la Universidad de Panamá,
+apasionado por el desarrollo web,
+la programación,
+el diseño de interfaces y el aprendizaje
+de nuevas tecnologías.
+
+
+
+</p>
+
+<br>
+
+<div
+style="display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;">
+
+<div>
+
+<i class="fa-solid fa-building-columns"
+style="color:#00e676;"></i>
+
+Universidad de Panamá
+
+</div>
+
+<div>
+
+<i class="fa-solid fa-laptop-code"
+style="color:#00e676;"></i>
+
+Ingeniería Informática
+
+</div>
+
+<div>
+
+
+</div>
+
+<div>
+
+
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+CONTACTO
+======================================================= -->
+
+<section>
+
+<h2 class="titulo">
+
+Contacto
+
+</h2>
+
+<div class="cards">
+
+<div class="card">
+
+<h3>
+
+<i class="fa-solid fa-envelope"></i>
+
+Correo
+
+</h3>
+
+<p>
+
+jonathan@correo.com
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+<i class="fa-solid fa-phone"></i>
+
+Teléfono
+
+</h3>
+
+<p>
+
+(+507) 6000-0000
+
+</p>
+
+</div>
+
+<div class="card">
+
+<h3>
+
+<i class="fa-solid fa-location-dot"></i>
+
+Ubicación
+
+</h3>
+
+<p>
+
+Ciudad de Panamá, Costa del Este.
+<iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7647.141469357998!2d-79.47095303362143!3d9.01414771915645!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8facabbc6c69231d%3A0xfcdb3fb1a6081c34!2sMalecon%20Costa%20Del%20Este!5e1!3m2!1ses-419!2spa!4v1783366558877!5m2!1ses-419!2spa" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ======================================================
+FOOTER
+======================================================= -->
+
+<div id="contadorVisitas" class="contador">👁️ Visitas: <span id="visitas">0</span></div>
+<footer>
+
+<h2>
+
+🌍 Mundo África
+
+</h2>
+
+<br>
+
+<p>
+
+Proyecto Final de Programación Web
+
+</p>
+
+<br>
+
+<div
+style="
+font-size:35px;
+display:flex;
+justify-content:center;
+gap:30px;">
+
+
+
+<i class="fab fa-instagram"></i>
+
+<i class="fab fa-youtube"></i>
+
+<i class="fab fa-github"></i>
+
+</div>
+
+<br>
+
+<p>
+
+© 2026 Todos los derechos reservados
+
+</p>
+
+</footer>
+
+
+
+
+</body>
+</html>
+
+
+<script>
+
+/*==========================================
+      SCROLL REVEAL
+==========================================*/
+
+ScrollReveal().reveal("section",{
+
+distance:"70px",
+
+origin:"bottom",
+
+duration:1200,
+
+interval:200
+
+});
+
+
+/*==========================================
+        CONTADOR DE VISITAS
+==========================================*/
+let visitas=localStorage.getItem("visitas");
+if(visitas===null){visitas=1;}else{visitas=parseInt(visitas)+1;}
+localStorage.setItem("visitas",visitas);
+document.getElementById("visitas").textContent=visitas;
+
+
+/*==========================================
+             CANVAS
+==========================================*/
+
+const canvas=document.getElementById("mundoCanvas");
+
+const ctx=canvas.getContext("2d");
+
+let nube1=0;
+
+let nube2=500;
+
+function paisaje(){
+
+ctx.clearRect(0,0,900,450);
+
+/* cielo */
+
+let grad=ctx.createLinearGradient(0,0,0,450);
+
+grad.addColorStop(0,"#6ec6ff");
+
+grad.addColorStop(.5,"#4fc3f7");
+
+grad.addColorStop(1,"#81d4fa");
+
+ctx.fillStyle=grad;
+
+ctx.fillRect(0,0,900,450);
+
+
+/* sol */
+
+ctx.beginPath();
+
+ctx.arc(760,80,50,0,Math.PI*2);
+
+ctx.fillStyle="#FFD54F";
+
+ctx.fill();
+
+
+/* montañas */
+
+ctx.fillStyle="#4CAF50";
+
+ctx.beginPath();
+
+ctx.moveTo(0,320);
+
+ctx.lineTo(120,170);
+
+ctx.lineTo(250,320);
+
+ctx.fill();
+
+ctx.beginPath();
+
+ctx.moveTo(180,320);
+
+ctx.lineTo(360,120);
+
+ctx.lineTo(540,320);
+
+ctx.fill();
+
+ctx.beginPath();
+
+ctx.moveTo(450,320);
+
+ctx.lineTo(680,150);
+
+ctx.lineTo(900,320);
+
+ctx.fill();
+
+
+/* nieve */
+
+ctx.fillStyle="white";
+
+ctx.beginPath();
+
+ctx.moveTo(320,165);
+
+ctx.lineTo(360,120);
+
+ctx.lineTo(400,165);
+
+ctx.fill();
+
+
+/* suelo */
+
+ctx.fillStyle="#2E7D32";
+
+ctx.fillRect(0,320,900,130);
+
+
+/* árbol */
+
+ctx.fillStyle="#6D4C41";
+
+ctx.fillRect(120,250,18,70);
+
+ctx.beginPath();
+
+ctx.arc(130,225,35,0,Math.PI*2);
+
+ctx.fillStyle="#2E7D32";
+
+ctx.fill();
+
+
+/* árbol */
+
+ctx.fillStyle="#6D4C41";
+
+ctx.fillRect(730,255,18,65);
+
+ctx.beginPath();
+
+ctx.arc(740,225,35,0,Math.PI*2);
+
+ctx.fillStyle="#388E3C";
+
+ctx.fill();
+
+
+/* nube 1 */
+
+ctx.fillStyle="white";
+
+ctx.beginPath();
+
+ctx.arc(nube1,70,18,0,Math.PI*2);
+
+ctx.arc(nube1+20,55,22,0,Math.PI*2);
+
+ctx.arc(nube1+45,70,18,0,Math.PI*2);
+
+ctx.fill();
+
+
+/* nube 2 */
+
+ctx.beginPath();
+
+ctx.arc(nube2,120,18,0,Math.PI*2);
+
+ctx.arc(nube2+25,100,25,0,Math.PI*2);
+
+ctx.arc(nube2+55,120,18,0,Math.PI*2);
+
+ctx.fill();
+
+
+ctx.font="bold 40px Poppins";
+
+ctx.fillStyle="#ffffff";
+
+ctx.fillText("MUNDO ÁFRICA",250,420);
+
+
+/* mover nubes */
+
+nube1+=0.7;
+
+nube2-=0.5;
+
+if(nube1>980){
+
+nube1=-80;
+
+}
+
+if(nube2<-80){
+
+nube2=980;
+
+}
+
+requestAnimationFrame(paisaje);
+
+}
+
+paisaje();
+
+
+/*==========================================
+          DRAG & DROP
+==========================================*/
+
+const objetos=document.querySelectorAll(".item");
+
+const zonas=document.querySelectorAll(".drop");
+
+let puntos=0;
+
+objetos.forEach(obj=>{
+
+obj.addEventListener("dragstart",e=>{
+
+e.dataTransfer.setData("id",obj.id);
+
+});
+
+});
+
+zonas.forEach(zona=>{
+
+zona.addEventListener("dragover",e=>{
+
+e.preventDefault();
+
+zona.style.background="#1B5E20";
+
+});
+
+zona.addEventListener("dragleave",()=>{
+
+zona.style.background="#10263a";
+
+});
+
+zona.addEventListener("drop",e=>{
+
+e.preventDefault();
+
+let id=e.dataTransfer.getData("id");
+
+if(id===zona.dataset.correct){
+
+zona.innerHTML="✔ Correcto";
+
+zona.style.background="#00C853";
+
+document.getElementById(id).style.display="none";
+
+puntos++;
+
+document.getElementById("score").innerHTML=
+
+"Puntos: "+puntos;
+
+document.getElementById("barra").style.width=
+
+(puntos*33.33)+"%";
+
+if(puntos==3){
+
+document.getElementById("mensaje").innerHTML=
+
+"🏆 ¡Felicidades! Has completado el juego. Tambien has obtenidos un 20% de descuento de tu viaje.";
+
+}
+
+}else{
+
+zona.innerHTML="❌ Intenta nuevamente, pero no tendrás descuento";
+
+zona.style.background="#C62828";
+
+}
+
+});
+
+});
+
+
+/*==========================================
+ BOTÓN VOLVER ARRIBA
+==========================================*/
+
+const boton=document.createElement("button");
+
+boton.innerHTML="↑";
+
+boton.style.position="relative";
+
+boton.style.right="30px";
+
+boton.style.bottom="30px";
+
+boton.style.width="60px";
+
+boton.style.height="60px";
+
+boton.style.borderRadius="50%";
+
+boton.style.border="none";
+
+boton.style.background="#00C853";
+
+boton.style.color="white";
+
+boton.style.fontSize="28px";
+
+boton.style.cursor="pointer";
+
+boton.style.display="none";
+
+boton.style.boxShadow="0 10px 25px rgba(0,0,0,.4)";
+
+document.body.appendChild(boton);
+
+window.addEventListener("scroll",()=>{
+
+if(window.scrollY>400){
+
+boton.style.display="block";
+
+}else{
+
+boton.style.display="none";
+
+}
+
+});
+
+boton.onclick=()=>{
+
+window.scrollTo({
+
+top:0,
+
+behavior:"smooth"
+
+});
+
+};
+
+</script>
+
+</body>
+
+</html>
